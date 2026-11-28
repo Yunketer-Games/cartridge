@@ -7,3 +7,7 @@ dist/
 tools/brand/out/
 release-notes-nightly.md
 release-notes-nightly.md
+
+# graphify: knowledge graph output and local hooks (rebuild with `graphify update .`)
+graphify-out/
+.claude/settings.local.json
