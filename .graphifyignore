@@ -1,0 +1,11 @@
+# graphify: skip third-party skill packs, tool state and images (noise for code search)
+.claude/
+.serena/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.svg
+*.gif
+package-lock.json
+CHANGELOG.md
